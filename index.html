@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pricing Cards Bootstrap</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="price.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    
+  </style>
+</head>
+<body>
+
+  <div class="pricing-wrap">
+    <div class="row g-4">
+
+      <!-- Enterprise -->
+      <div class="col-12 col-md-6 col-lg-3">
+        <div class="card card-pricing accent-1">
+          <div class="card-header-style">ENTERPRISE</div>
+          <div class="ribbon"></div>
+          <div class="price-row">
+            <p class="price-large">$59</p>
+            <p class="per-month">PER MONTH</p>
+          </div>
+
+          <ul class="features">
+            <li>10GB Disk Space <span></span></li>
+            <li>100GB Monthly Bandwidth <span></span></li>
+            <li>20 Email Accounts <span></span></li>
+            <li>Unlimited subdomains <span></span></li>
+          </ul>
+<button type="button" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#signinModal">
+  Sign In
+</button>
+
+   
+        </div>
+      </div>
+
+      <!-- Professional -->
+      <div class="col-12 col-md-6 col-lg-3">
+        <div class="card card-pricing accent-2">
+          <div class="card-header-style">PROFESSIONAL</div>
+          <div class="ribbon"></div>
+          <div class="price-row">
+            <p class="price-large">$29</p>
+            <p class="per-month">PER MONTH</p>
+          </div>
+
+          <ul class="features">
+            <li>5GB Disk Space <span></span></li>
+            <li>50GB Monthly Bandwidth <span></span></li>
+            <li>10 Email Accounts <span></span></li>
+            <li>Unlimited subdomains <span></span></li>
+          </ul>
+<button type="button" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#signinModal">
+  Sign In
+</button>
+  
+        </div>
+      </div>
+
+      <!-- Standard -->
+      <div class="col-12 col-md-6 col-lg-3">
+        <div class="card card-pricing accent-3">
+          <div class="card-header-style">STANDARD</div>
+          <div class="ribbon"></div>
+          <div class="price-row">
+            <p class="price-large">$19</p>
+            <p class="per-month">PER MONTH</p>
+          </div>
+
+          <ul class="features">
+            <li>3GB Disk Space <span></span></li>
+            <li>25GB Monthly Bandwidth <span></span></li>
+            <li>5 Email Accounts <span></span></li>
+            <li>Unlimited subdomains <span></span></li>
+          </ul><button type="button" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#signinModal">
+  Sign In
+</button>
+
+        </div>
+      </div>
+
+      <!-- Basic -->
+      <div class="col-12 col-md-6 col-lg-3">
+        <div class="card card-pricing accent-4">
+          <div class="card-header-style">BASIC</div>
+          <div class="ribbon"></div>
+          <div class="price-row">
+            <p class="price-large">$9</p>
+            <p class="per-month">PER MONTH</p>
+          </div>
+
+          <ul class="features">
+            <li>1GB Disk Space <span></span></li>
+            <li>10GB Monthly Bandwidth <span></span></li>
+            <li>2 Email Accounts <span></span></li>
+            <li>Unlimited subdomains <span></span></li>
+          </ul>
+<button type="button" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#signinModal">
+  Sign In
+</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+<!-- Sign In Modal -->
+<div class="modal fade" id="signinModal" tabindex="-1" aria-labelledby="signinModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+
+      <!-- Modal Header -->
+      <div class="modal-header">
+        <h5 class="modal-title" id="signinModalLabel">Sign In</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+
+      <!-- Modal Body -->
+      <div class="modal-body">
+        <form>
+          <div class="mb-3">
+            <label for="signinEmail" class="form-label">Email address</label>
+            <input type="email" class="form-control" id="signinEmail" placeholder="name@example.com" required>
+          </div>
+          <div class="mb-3">
+            <label for="signinPassword" class="form-label">Password</label>
+            <input type="password" class="form-control" id="signinPassword" placeholder="Enter password" required>
+          </div>
+          <button type="submit" class="submit">Sign In</button>
+        </form>
+      </div>
+
+      <!-- Modal Footer -->
+      <div class="modal-footer">
+        <small class="text-muted">Don’t have an account? <a href="#">Register</a></small>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
